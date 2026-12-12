@@ -19,36 +19,45 @@
 .navbar-container {
     background-color: #111D2E;
 }
+
 .navbar-container nav {
-    padding: 0px 24px;
+    padding: 18px 24px;
     background-color: #111D2E;
 }
+
 .logo {
     color: #37C8FF;
 }
+
 .logo span {
     color: #FFFFFF;
 }
+
 .btn-icon {
     color: white;
 }
+
 .drawer-header {
     justify-content: space-between;
     padding: 5px 10px;
 }
+
 .nav-items-body {
     justify-content: end;
     align-items: center;
 }
+
 .nav-items-body ul {
     align-items: center;
 }
+
 .nav-items-body ul li a {
     margin: 0px 30px;
     font-size: 14px;
     font-weight: 400;
     color: #FFFFFF;
 }
+
 .navbar-button {
     padding: 8px 8px 8px 40px;
     background: linear-gradient(to right, #1671FF, #1458DF);
@@ -56,19 +65,167 @@
     border: none;
     transition: transform 0.6s ease-in-out;
 }
+
 .navbar-button:hover {
     transform: scale(1.1);
 }
+
 .navbar-button li {
     display: flex;
     align-items: center;
 }
+
 .navbar-button li i {
-    color:  white;
+    color: white;
 }
-.navbar-button li a{
+
+.navbar-button li a {
     text-decoration: none;
     margin-left: 4px !important;
 }
+
 /* navbar end */
+
+/* banner start */
+.banner-container {
+    justify-content: space-around;
+}
+.banner {
+    background: linear-gradient(to right, #071426, #09244E);
+    padding: 70px 0px;
+}
+/* left banner */
+.availability {
+    width: 206px;
+    padding: 8px 25px;
+    border: 1px solid #163A54;
+    border-radius: 20px;
+    background-color: #091F36;
+}
+
+.availability li {
+    font-size: 12px;
+    font-weight: 600;
+    color: #9DDFFB;
+    list-style: disc;
+}
+
+.left-banner-introduction {
+    margin-top: 25px;
+}
+
+.first-intro {
+    font-size: 18px;
+    font-weight: 600;
+    color: #80BFFF;
+}
+
+.name {
+    font-size: 65px;
+    font-weight: 900;
+    color: #176BFF;
+    margin: 5px 0px;
+}
+
+.name span {
+    color: white;
+}
+
+.designation {
+    font-size: 23px;
+    font-weight: 600;
+    color: #D9E1EA;
+}
+
+.designation span {
+    color: #6F88A8;
+}
+
+.intro-description {
+    font-size: 16px;
+    font-weight: 400;
+    color: #95A6BA;
+    margin: 22px 0px;
+    width: 540px;
+}
+
+.view-my-work-button {
+    padding: 8px 20px;
+    margin-right: 6px;
+}
+
+.download-resume-button {
+    background: #192535;
+    border: 1px solid white;
+    padding: 7px 20px;
+    margin-left: 6px;
+}
+
+.download-resume-button,
+.view-my-work-button {
+    border-radius: 5px;
+}
+
+.download-resume-button li a,
+.view-my-work-button li a {
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+}
+.social-media-finder {
+    display: flex;
+    align-items: center;
+    margin: 20px 0px 40px;
+}
+.social-media-finder p {
+    font-size: 12px;
+    font-weight: 600;
+    color: #8294AA;
+    margin-right: 3px;
+}
+.social-media-finder hr {
+    width: 30px;
+    margin-right: 5px;
+}
+.github, .linkedin, .facebook {
+    border: 1px solid #435163;
+    border-radius: 3px;
+    margin: 0px 5px;
+}
+.github a i,
+.linkedin a i,
+.facebook a i {
+    color: #435163;
+}
+.projects h2,
+.clients h2,
+.satisfaction h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: white;
+}
+.my-portfolio {
+    justify-content: space-between;
+    margin-top: 70px;
+}
+.my-portfolio hr {
+    width: 2px;
+    height: 45px;
+    border: none;
+    background-color: white;
+}
+.projects span,
+.clients span,
+.satisfaction span {
+    color: #37C8FF;
+}
+.projects p,
+.clients p,
+.satisfaction p {
+    font-size: 11px;
+    font-weight: 400;
+    color: #70839B;
+}
+/* banner end */
+
 /* header end */

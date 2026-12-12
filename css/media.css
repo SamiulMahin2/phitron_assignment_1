@@ -1,8 +1,13 @@
+
 /* Extra small devices (portrait phones, less than 576px)*/
-@media (max-width: 575.98px) {
+@media(max-width: 575.98px) {
     /* header start */
 
     /* navbar start */
+    .navbar-container nav {
+        padding: 10px 24px;
+    }
+
     .drawer-body {
         background-color: #111D2E;
     }
@@ -21,6 +26,65 @@
     }
 
     /* navbar end */
+
+    /* banner start */
+    .banner {
+        padding: 35px 0px;
+    }
+
+    .banner-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* left banner */
+    .left-banner {
+        text-align: center;
+    }
+
+    .availability {
+        margin: auto;
+    }
+
+    .name {
+        font-size: 45px;
+    }
+
+    .designation {
+        font-size: 20px;
+        line-height: 30px;
+        padding: 0px 60px;
+        margin: 12px 0px;
+    }
+
+    .intro-description {
+        width: 100%;
+        margin: 15px 0px;
+    }
+
+    .view-my-work-button,
+    .download-resume-button {
+        display: block;
+        width: 80%;
+        margin: 20px auto;
+        padding: 15px 0px;
+    }
+
+    .view-my-work-button li,
+    .download-resume-button li {
+        justify-content: center;
+    }
+
+    .social-media-finder {
+        justify-content: center;
+    }
+
+    .my-portfolio {
+        padding: 0px 30px;
+        margin-top: 35px;
+    }
+
+    /* banner end */
 
     /* header end */
 }
@@ -47,6 +111,35 @@
     }
 
     /* navbar end */
+
+    /* banner start */
+    .banner {
+        padding: 45px 0px;
+    }
+
+    .banner-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* left banner */
+    .left-banner {
+        text-align: center;
+    }
+
+    .availability {
+        margin: auto;
+    }
+
+    .social-media-finder {
+        justify-content: center;
+    }
+
+    .my-portfolio {
+        margin-top: 45px;
+    }
+
+    /* banner end */
 
     /* header end */
 }
