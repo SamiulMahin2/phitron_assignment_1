@@ -1,0 +1,61 @@
+/* Extra small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) {
+    /* header start */
+
+    /* navbar start */
+    .drawer-body {
+        background-color: #111D2E;
+    }
+
+    .navbar-button {
+        padding: 2px 15px 2px 12px;
+    }
+
+    .nav-items-body {
+        justify-content: normal;
+        padding: 10px 0 20px;
+    }
+
+    .nav-items-body ul li a {
+        margin: 5px 0px;
+    }
+
+    /* navbar end */
+
+    /* header end */
+}
+
+/* Small devices (landscape phones, 576px and up)*/
+@media (min-width: 576px) and (max-width: 767.98px) {}
+
+/* Medium devices (tablets, 768px and up)*/
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+    /* header start */
+
+    /* navbar start */
+    .navbar-container nav {
+        padding: 0px 15px;
+    }
+
+    .nav-items-body ul li a {
+        margin: 0px 15px;
+    }
+
+    .navbar-button {
+        padding: 8px 8px 8px 20px;
+    }
+
+    /* navbar end */
+
+    /* header end */
+}
+
+/* Large devices (desktops, 992px and up)*/
+@media (min-width: 992px) and (max-width: 1199.98px) {}
+
+/* Extra large devices (large desktops, 1200px and up)*/
+@media (min-width: 1200px) and (max-width: 1399.98px) {}
+
+/* Extra extra large devices (large desktops, 1200px and up)*/
+@media (min-width1400px) {}
