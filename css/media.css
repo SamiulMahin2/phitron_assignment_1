@@ -112,6 +112,52 @@
     /* banner end */
 
     /* header end */
+
+    /* main start */
+    main {
+        margin: 60px 0px 60px;
+    }
+
+    /* about me start */
+    .about-me {
+        flex-direction: column-reverse;
+    }
+
+    /* about me left part */
+    .box12,
+    .box11 {
+        width: 290px;
+    }
+
+    .box12 {
+        padding: 35px 30px 40px 30px;
+    }
+
+    .box2 {
+        padding: 14px 10px 14px 14px;
+        left: 35%;
+        top: 92%;
+    }
+
+    *
+
+    /* about me right part */
+    .about-me-right {
+        margin: 0px 18px 50px;
+    }
+
+    .about-me-heading {
+        font-size: 26px;
+    }
+
+    .about-me-last-part {
+        flex-direction: column;
+        margin: 26px 0px;
+        align-items: normal;
+    }
+
+    /* about me end */
+    /* main end */
 }
 
 /* Small devices (landscape phones, 576px and up)*/
@@ -121,7 +167,6 @@
 @media (min-width: 768px) and (max-width: 991.98px) {
 
     /* header start */
-
     /* navbar start */
     .navbar-container nav {
         padding: 0px 15px;
@@ -168,21 +213,42 @@
     .right-banner {
         margin-top: 50px;
     }
-    /* banner end */
 
+    /* banner end */
     /* header end */
+
+    /* main start */
+    main {
+        margin: 90px 0px 90px;
+    }
+
+    /* about me start */
+    .about-me {
+        flex-direction: column-reverse;
+    }
+
+    /* about me right part */
+    .about-me-right {
+        margin: 0px 40px 50px;
+    }
+
+    /* about me end */
+    /* main end */
 }
 
 /* Large devices (desktops, 992px and up)*/
 @media (min-width: 992px) and (max-width: 1199.98px) {
+
     /* header start */
     /* navbar start */
     .left-banner {
         margin-left: 20px;
     }
+
     .right-banner {
         margin-right: 20px;
     }
+
     /* navbar end */
     /* header end */
 }
