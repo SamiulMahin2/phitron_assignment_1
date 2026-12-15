@@ -42,7 +42,12 @@
     }
 
     .availability {
+        padding: 8px 0px;
         margin: auto;
+    }
+
+    .availability li {
+        list-style: none;
     }
 
     .name {
@@ -114,13 +119,10 @@
     /* header end */
 
     /* main start */
-    main {
-        margin: 60px 0px 60px;
-    }
-
     /* about me start */
     .about-me {
         flex-direction: column-reverse;
+        margin: 60px 0px 60px;
     }
 
     /* about me left part */
@@ -157,6 +159,35 @@
     }
 
     /* about me end */
+
+    /* tools section start */
+    .tools {
+        padding: 40px 10px;
+    }
+
+    /* tools section upper part */
+    .tools-upper-heading {
+        font-size: 25px;
+        margin: 10px 0px;
+    }
+
+    /* tools section lower part */
+    .tools-section-lower-part {
+        margin-top: 30px;
+        flex-direction: column;
+    }
+
+    /* lower left part */
+    .lower-left-part {
+        padding: 15px;
+    }
+
+    /* lower right part */
+    .lower-right-part {
+        padding: 15px;
+    }
+
+    /* tools section end */
     /* main end */
 }
 
@@ -218,13 +249,11 @@
     /* header end */
 
     /* main start */
-    main {
-        margin: 90px 0px 90px;
-    }
 
     /* about me start */
     .about-me {
         flex-direction: column-reverse;
+        margin: 90px 0px 90px;
     }
 
     /* about me right part */
@@ -233,6 +262,21 @@
     }
 
     /* about me end */
+
+    /* tools section start */
+    .tools {
+        padding: 70px;
+    }
+
+    *
+
+    /* tools section upper part */
+    /* tools section lower part */
+    .tools-section-lower-part {
+        flex-direction: column;
+    }
+
+    /* tools section end */
     /* main end */
 }
 

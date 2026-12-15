@@ -273,13 +273,11 @@
 
 /* main start */
 /* about me start */
-main {
-    margin: 112px auto;
-}
 
 .about-me {
     justify-content: space-between;
     align-items: center;
+    margin: 112px auto;
 }
 
 /* about me left part */
@@ -352,6 +350,7 @@ main {
 .about-me-right {
     margin: 0px 0px 0px 90px;
 }
+
 .about-me-first-p {
     font-size: 11px;
     font-weight: 800;
@@ -374,9 +373,11 @@ main {
     font-weight: 600;
     color: #263850;
 }
+
 .about-me-description-first-part {
     margin: 5px 0px;
 }
+
 .about-me-description-first-part,
 .about-me-description-second-part {
     font-size: 14px;
@@ -434,9 +435,175 @@ main {
     border: none;
     background: transparent;
 }
+
 .about-me-button span {
     margin-right: 8px;
 }
 
 /* about me end */
+
+/* tools section start */
+.tools {
+    background: #F4F7FB;
+    padding: 110px;
+}
+
+/* tools section upper part */
+.tools-section-upper-part {
+    text-align: center;
+}
+
+.tools-upper-intro {
+    font-size: 11px;
+    font-weight: 800;
+    color: #176BFF;
+}
+
+.tools-upper-heading {
+    font-size: 40px;
+    font-weight: 700;
+    color: #0C1C31;
+    margin: 15px 0px;
+}
+
+.tools-upper-heading span {
+    color: #176BFF;
+}
+
+.tools-upper-description {
+    font-size: 16px;
+    font-weight: 400;
+    color: #64748B;
+}
+
+/* tools section lower part */
+.tools-section-lower-part {
+    gap: 28px;
+    margin-top: 55px;
+}
+
+/* lower left part */
+.lower-left-part {
+    background: white;
+    padding: 30px;
+    flex: 1;
+    border-radius: 18px;
+    box-shadow: 0px 10px 35px 0px rgba(20, 40, 70, 0.05);
+}
+
+.left-upper {
+    align-items: end;
+    gap: 5px;
+}
+
+.left-upper-text h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #0C1C31;
+}
+
+.left-upper-text p {
+    font-size: 11px;
+    font-weight: 400;
+    color: #64748B;
+}
+
+.left-lower {
+    margin: 30px 0px 0px;
+}
+
+.expertise {
+    font-size: 9px;
+    font-weight: 400;
+    color: #8A99AA;
+}
+
+.indicator-text {
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0px 5px;
+}
+
+.language {
+    font-size: 12px;
+    font-weight: 600;
+    color: #0C1C31;
+}
+
+.percentage {
+    font-size: 10px;
+    font-weight: 900;
+    color: #176BFF;
+}
+
+.indicator hr {
+    margin-top: 30px;
+}
+
+/* lower right part */
+.lower-right-part {
+    flex: 1;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0px 10px 35px 0px rgba(20, 40, 70, 0.05);
+}
+
+.right-lower-part {
+    margin: 35px 0px 25px;
+}
+
+.education-part {
+    margin: 30px 0px;
+}
+.education-part hr {
+    margin-top: 10px;
+}
+.year {
+    font-size: 10px;
+    font-weight: 700;
+    color: #176BFF;
+}
+
+.degree-name {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0C1C31;
+    margin-top: 15px;
+}
+
+.institution {
+    font-size: 12px;
+    font-weight: 400;
+    color: #52667E;
+    margin: 5px 0px;
+}
+
+.department {
+    font-size: 11px;
+    font-weight: 400;
+    color: #64748B;
+}
+
+.continuous-learner {
+    align-items: start;
+    gap: 5px;
+    background: #EEF5FF;
+    padding: 14px;
+    border-radius: 10px;
+}
+
+.continuous-learner-text h2 {
+    font-size: 12px;
+    font-weight: 700;
+    color: #0C1C31;
+}
+
+.continuous-learner-text p {
+    font-size: 10px;
+    font-weight: 400;
+    color: #64758A;
+}
+
+/* tools section end */
 /* main end */
