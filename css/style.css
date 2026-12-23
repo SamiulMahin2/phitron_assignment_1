@@ -779,7 +779,7 @@ body {
 
 /* contact start */
 .contact {
-    background: #F4F7FB;
+    background: white;
     padding: 90px 0px;
 }
 
@@ -822,11 +822,13 @@ body {
 .contact-form {
     display: flex;
     flex-direction: column;
-    background: white;
+    background: #F4F7FB;
     padding: 32px;
     border-radius: 18px;
 }
-
+.form-heading {
+    color: #29384A;
+}
 .contact-form label {
     font-size: 12px;
     font-weight: 600;
@@ -836,6 +838,7 @@ body {
 
 .contact-form input,
 .contact-form textarea {
+    background: white;
     padding: 10px 12px;
     font-size: 13px;
     border: 1px solid #DCE3EC;
