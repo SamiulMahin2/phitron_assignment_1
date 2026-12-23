@@ -302,3 +302,50 @@
 
 /* Extra extra large devices (large desktops, 1200px and up)*/
 @media (min-width1400px) {}
+
+/* new sections: phones and tablets */
+@media (max-width: 991.98px) {
+
+    .project-list,
+    .contact-wrapper {
+        flex-direction: column;
+    }
+
+    .experience,
+    .my-projects,
+    .contact {
+        padding: 50px 30px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}
+
+
+/* drawer menu below desktop */
+@media (max-width: 991.98px) {
+    .navbar-container nav {
+        padding: 12px 24px;
+    }
+
+    .drawer-body {
+        background-color: #111D2E;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        place-items: center;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        place-items: normal;
+    }
+
+    .details .carousel-item img {
+        height: 220px;
+    }
+}
