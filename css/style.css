@@ -14,6 +14,15 @@
     padding: 0px;
 }
 
+/* keep the site light in dark mode */
+:root {
+    color-scheme: light;
+}
+
+body {
+    background-color: #ffffff;
+}
+
 /* header start */
 /* navbar start */
 .navbar-container {
